@@ -1,4 +1,4 @@
 # Arkitektur
 Här beskrivs systemets arkitektur. En mer noggrann beskrivning finns i ett Arkitektur-dokument, se länk.
 ## Arkitektur
-![](https://github.com/emilime93/se.kth.ii1302.grupp2/)
+![](https://github.com/emilime93/se.kth.ii1302.grupp2/blob/master/Arkitektur/Arkitektur.png)
