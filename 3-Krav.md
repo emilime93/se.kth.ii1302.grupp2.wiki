@@ -5,6 +5,7 @@
 * Användaren ska på hemsidan kunna se den nuvarande texten på skärmen.
 * Man ska kunna se texten på skärmen.
 * Spara personliga meddelanden för snabbval.
+* Användaren ska autentiseras för åtkomst till valda DigiBoards.
 
 ## Icke-funktionella krav
 * Displayen ska kunna kommunicera med kontrollenheten (en raspberry pi) trådlöst.
