@@ -3,7 +3,7 @@
 * Användaren ska kunna gå in på en hemsida, och där ange en text som ska visas på skylten.
 * Användaren ska kunna rensa skylten från meddelanden.
 * Användaren ska på hemsidan kunna se den nuvarande texten på skärmen.
-* Användare ska kunna se texten på skärmen.
+* Man ska kunna se texten på skärmen.
 * Spara personliga meddelanden för snabbval.
 
 ## Icke-funktionella krav
