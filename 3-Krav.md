@@ -4,6 +4,7 @@
 * Användaren ska kunna rensa skylten från meddelanden.
 * Användaren ska på hemsidan kunna se den nuvarande texten på skärmen.
 * Användare ska kunna se texten på skärmen.
+* Spara personliga meddelanden för snabbval av meddelanden.
 
 ## Icke-funktionella krav
 * Displayen ska kunna kommunicera med kontrollenheten (en raspberry pi) trådlöst.
