@@ -10,8 +10,7 @@
 ## Icke-funktionella krav
 * Displayen ska kunna kommunicera med kontrollenheten (en raspberry pi) trådlöst.
 * Displayen ska slå på sin backlight när ett nytt meddelande angetts.
-* Displayen ska slå av sin backlight när meddelandet rensats.
+* När ett meddelande rensas ska displayen ska slå av sin backlight och modulen sättas i sleep mode.
 * Meddelandet ska synas på displayen så gott som direkt, utan någon fördröjning som påverkar användarupplevelsen.
 * Texten som anges ska vara max XX tecken lång.
 * Kommunikationen måste vara pålitlig så att texten kommer fram exakt som den angavs.
-* Modulen(DigiBoard) ska kunna sättas i sleep mode.
