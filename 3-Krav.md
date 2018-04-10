@@ -14,3 +14,5 @@
 * Meddelandet ska synas på displayen så gott som direkt, utan någon fördröjning som påverkar användarupplevelsen.
 * Texten som anges ska vara max XX tecken lång.
 * Kommunikationen måste vara pålitlig så att texten kommer fram exakt som den angavs.
+
+![Functionalities for clients and spectator](https://github.com/emilime93/se.kth.ii1302.grupp2/blob/master/wiki-resources/DigiBoard-UseCase.jpg)
