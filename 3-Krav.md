@@ -6,6 +6,7 @@
 * Man ska kunna se texten på skärmen.
 * Spara personliga meddelanden för snabbval.
 * Användaren ska autentiseras för åtkomst till valda DigiBoards.
+* Användaren kan ange en tidsgräns för hur länge meddelandet visas, innan det automatiskt tas bort.
 
 ## Icke-funktionella krav
 * Displayen ska kunna kommunicera med kontrollenheten (en raspberry pi) trådlöst.
